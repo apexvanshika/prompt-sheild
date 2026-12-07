@@ -1,0 +1,29 @@
+
+export default function Home() {
+  return (
+    <main style={{
+      minHeight: "100vh",
+      background: "#09090b",
+      color: "white",
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "center",
+      alignItems: "center",
+      fontFamily: "Arial, sans-serif",
+      padding: "30px",
+      textAlign: "center"
+    }}>
+      <h1 style={{ fontSize: "52px" }}>
+        PromptShield
+      </h1>
+
+      <p style={{ color: "#a1a1aa", fontSize: "18px" }}>
+        Protect your prompts. Secure your AI workflow.
+      </p>
+
+      <p style={{ color: "#71717a" }}>
+        AI Prompt Security Platform
+      </p>
+    </main>
+  );
+}
