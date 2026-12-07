@@ -1,0 +1,19 @@
+
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "PromptShield",
+  description: "Protect your prompts with PromptShield.",
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <body>{children}</body>
+    </html>
+  );
+}
