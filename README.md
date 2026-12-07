@@ -103,6 +103,12 @@ npm run build
 npm run start
 ```
 
+### Deploying to Vercel
+
+1. Ensure `package.json`, `next.config.ts`, `vercel.json`, and `src/app/` are all committed in your repository.
+2. If this project sits inside a `promptshield/` subfolder in your GitHub repository, set **Project Settings → General → Root Directory** to `promptshield` in Vercel.
+3. Vercel will detect `framework: "nextjs"` from `vercel.json` and run `npm run build`.
+
 ---
 
 ## API Quick Reference
